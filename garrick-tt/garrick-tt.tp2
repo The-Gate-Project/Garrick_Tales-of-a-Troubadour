@@ -24,15 +24,18 @@ LANGUAGE ~Simplified Chinese (Esceen)~
 LANGUAGE ~Russian (Neoko5)~
          ~russian~
          ~garrick-tt/tra/russian/russian.tra~
-
+LANGUAGE ~Polish (by my_summertime, SoM Membress, part of CoB Clan)~
+         ~polish~
+         ~garrick-tt/tra/polish/polish.tra~
+		 
 BEGIN @2
 DESIGNATED 0
 LABEL ~garrick-mirandir~
 
 ACTION_IF GAME_IS ~bgee eet~ THEN BEGIN
-        REQUIRE_FILE ~override/X#BG1NPCPhase2.G3~ @-3 // nécessite le BG1NPC
+        REQUIRE_FILE ~override/X#BG1NPCPhase2.G3~ @-3 // nÃ©cessite le BG1NPC
         // on convertit les tra en utf8
-		// ne pas convertir german_ee.tra et french_ee.tra, ils sont déjà en utf8
+		// ne pas convertir german_ee.tra et french_ee.tra, ils sont dÃ©jÃ  en utf8
 		ACTION_DEFINE_ARRAY noconvert BEGIN english_ee german_ee french_ee schinese_ee russian russian_ee END
 		ACTION_DEFINE_ARRAY reload BEGIN english french german schinese russian END
 		LAF HANDLE_CHARSETS
@@ -43,25 +46,25 @@ ACTION_IF GAME_IS ~bgee eet~ THEN BEGIN
 						noconvert_array = noconvert
 						reload_array = reload
 		END
-        // charger les équivalences de nom pour BGEE
+        // charger les Ã©quivalences de nom pour BGEE
 		ACTION_IF GAME_IS ~bgee~ THEN BEGIN
 			INCLUDE ~garrick-tt/lib/var_bgee.tpa~
 		END ELSE BEGIN
 			INCLUDE ~garrick-tt/lib/var_eet.tpa~
 		END
 END ELSE BEGIN
-        //REQUIRE_FILE ~AR7200.are~ @3 // nécessite BGT
-        REQUIRE_FILE ~override/X#BG1NPCPhase2.G3~ @-3 // nécessite le BG1NPC
-        // charger les équivalences de nom pour BGT
+        //REQUIRE_FILE ~AR7200.are~ @3 // nÃ©cessite BGT
+        REQUIRE_FILE ~override/X#BG1NPCPhase2.G3~ @-3 // nÃ©cessite le BG1NPC
+        // charger les Ã©quivalences de nom pour BGT
         INCLUDE ~garrick-tt/lib/var_bgt.tpa~
 END
 
 ACTION_IF GAME_IS ~bgee eet~ THEN BEGIN
-        // on charge les descriptions d'objets / textes modifiés pour BGEE
+        // on charge les descriptions d'objets / textes modifiÃ©s pour BGEE
         LOAD_TRA ~garrick-tt/tra/%LANGUAGE%/%LANGUAGE%_ee.tra~
 END
 
-// on ajoute les textes du journal à bgee.sql (n'a d'effet qu'avec BGEE)
+// on ajoute les textes du journal Ã  bgee.sql (n'a d'effet qu'avec BGEE)
 ADD_JOURNAL @427 @428 @482 @483 @579 USING ~garrick-tt/tra/%LANGUAGE%/%LANGUAGE%.tra~
 
 /////////////////////////////////////////////////////
@@ -105,7 +108,7 @@ COPY ~garrick-tt/spl/gtt#s2a.spl~ ~override/gtt#s2a.spl~
       SAY NAME1 @7
 COPY ~garrick-tt/spl/gtt#s2b.spl~ ~override/gtt#s2b.spl~
 
-// Ajout de la petite flûte et de sa grande soeur
+// Ajout de la petite flÃ»te et de sa grande soeur
 
 COPY ~garrick-tt/bam/gtt#fl.bam~ ~override/gtt#fl.bam~
 
@@ -205,12 +208,12 @@ COPY ~garrick-tt/spl/gtt#bd.spl~ ~override/gtt#bd.spl~
 COPY ~garrick-tt/eff/gtt#bds.eff~ ~override/gtt#bds.eff~
 COPY ~garrick-tt/eff/gtt#bdb.eff~ ~override/gtt#bdb.eff~
 
-// Ajout du sort "Bénédiction de Larriaz"
+// Ajout du sort "BÃ©nÃ©diction de Larriaz"
 
 COPY ~garrick-tt/spl/gtt#sir.spl~ ~override/gtt#sir.spl~
       SAY NAME1 @300
 
-// Ajout du sort "Volonté d'Umberlie"
+// Ajout du sort "VolontÃ© d'Umberlie"
 
 COPY ~garrick-tt/spl/gtt#vu.spl~ ~override/gtt#vu.spl~
       SAY NAME1 @22
@@ -221,7 +224,7 @@ COPY ~garrick-tt/spl/gtt#bou.spl~ ~override/gtt#bou.spl~
 COPY ~garrick-tt/spl/gtt#ecl.spl~ ~override/gtt#ecl.spl~
         SAY NAME1 @-502
 
-// Ajout de la Pierre du désert
+// Ajout de la Pierre du dÃ©sert
 COPY ~garrick-tt/bam/gtt#gde.bam~ ~override/gtt#gde.bam~
 COPY ~garrick-tt/itm/gtt#gde.itm~ ~override/gtt#gde.itm~
 	SAY NAME1 @-520
@@ -247,7 +250,7 @@ EXTEND_TOP ~%DryadFalls%.bcs~ ~garrick-tt/baf/dryadfalls.baf~ EVALUATE_BUFFER
 // dialogues pour la Ballade du Nain Fou
 COMPILE ~garrick-tt/d/durlag.d~ EVALUATE_BUFFER
 
-EXTEND_TOP ~%GARRICK_BCS%.bcs~ ~garrick-tt/baf/garrick_bcs.baf~ EVALUATE_BUFFER // garrick_bcs.baf contient également des ajouts de script pour Garrick autre que ceux concernant la Ballade du Nain Fou
+EXTEND_TOP ~%GARRICK_BCS%.bcs~ ~garrick-tt/baf/garrick_bcs.baf~ EVALUATE_BUFFER // garrick_bcs.baf contient Ã©galement des ajouts de script pour Garrick autre que ceux concernant la Ballade du Nain Fou
 
 
 	ACTION_IF GAME_IS ~bgee eet~ BEGIN
@@ -331,7 +334,7 @@ COPY ~garrick-tt/cre/gtt#fa1.cre~ ~override~
 // dialogue avec Larriaz
 COMPILE ~garrick-tt/d/larriaz.d~ EVALUATE_BUFFER
 
-// remarque après Aec'Letec
+// remarque aprÃ¨s Aec'Letec
 COMPILE ~garrick-tt/d/aecletec.d~ EVALUATE_BUFFER
 
 // explication des chansons
@@ -347,7 +350,7 @@ DECOMPILE_AND_PATCH BEGIN
 END
 COMPILE ~garrick-tt/d/tenya2.d~ EVALUATE_BUFFER // 2
 
-// BGEE change les conditions d'apparition de Tenya à la Porte, il faut donc adapter
+// BGEE change les conditions d'apparition de Tenya Ã  la Porte, il faut donc adapter
 ACTION_IF GAME_IS ~bgee eet~ THEN BEGIN
 		COMPILE ~garrick-tt/d/pumberl.d~ EVALUATE_BUFFER
 END
@@ -360,12 +363,12 @@ COMPILE ~garrick-tt/baf/gtt#enri.baf~ EVALUATE_BUFFER
 COMPILE ~garrick-tt/d/gtt#enri.d~ EVALUATE_BUFFER
 EXTEND_TOP ~%NBaldursGate_ThreeOldKegs_L3%.bcs~ ~garrick-tt/baf/nbaldursgate_threeoldkegs_l3.baf~ EVALUATE_BUFFER
 
-// on ajoute la version perso du serviteur aérien
+// on ajoute la version perso du serviteur aÃ©rien
 COPY ~garrick-tt/cre/gtt#ser.cre~ ~override/gtt#ser.cre~
         SAY NAME1 @-500
         SAY NAME2 @-500
 
-// dialogue avec Silence, concernant la Pierre du Désert
+// dialogue avec Silence, concernant la Pierre du DÃ©sert
 COMPILE ~garrick-tt/d/pierredesert.d~ EVALUATE_BUFFER
 
 ACTION_IF GAME_IS ~bgt~ THEN BEGIN
@@ -399,36 +402,36 @@ ACTION_IF FILE_EXISTS_IN_GAME ~bd0010.are~ THEN BEGIN
         EXTEND_TOP ~BD0109.bcs~ ~garrick-tt/baf/bd0109.baf~ EVALUATE_BUFFER
 END
 
-// Patche directement le dlg pour pouvoir modifier les dialogues ajoutés par le BG1NPC
+// Patche directement le dlg pour pouvoir modifier les dialogues ajoutÃ©s par le BG1NPC
 COPY_EXISTING ~garrij.dlg~ ~override~
 DECOMPILE_AND_PATCH BEGIN
-	// Ajoute des variables pour savoir si Garrick a eu l'armure de barde rajoutée par le BG1NPC (1/2)
+	// Ajoute des variables pour savoir si Garrick a eu l'armure de barde rajoutÃ©e par le BG1NPC (1/2)
 	REPLACE_TEXTUALLY CASE_SENSITIVE EXACT_MATCH ~SetGlobal("X#PostMyrChat","GLOBAL",2)~ ~SetGlobal("X#PostMyrChat","GLOBAL",2) SetGlobal("gtt#armuregarrick","GLOBAL",1)~
 END
 
 COPY_EXISTING ~halbaz.dlg~ ~override~
 DECOMPILE_AND_PATCH BEGIN
-	// Ajoute des variables pour savoir si Garrick a eu l'armure de barde rajoutée par le BG1NPC (2/2)
+	// Ajoute des variables pour savoir si Garrick a eu l'armure de barde rajoutÃ©e par le BG1NPC (2/2)
 	REPLACE_TEXTUALLY CASE_SENSITIVE EXACT_MATCH ~GiveItemCreate("X#GARCH2",Player1,1,0,0)~ ~GiveItemCreate("X#GARCH2",Player1,1,0,0) SetGlobal("gtt#armuregarrick","GLOBAL",2)~
 END
 
-// on met Tenya à un niveau plus élevé
+// on met Tenya Ã  un niveau plus Ã©levÃ©
 COPY_EXISTING ~TENYA.cre~ ~override~
               ~TENYA2.cre~ ~override~
-        WRITE_BYTE 0x234 15 // niveau 15 pour la première classe
+        WRITE_BYTE 0x234 15 // niveau 15 pour la premiÃ¨re classe
 
 /////////////////////////////////////////////////////
 // Ajout des cutscenes
 /////////////////////////////////////////////////////
 
-// Cutscene des sirènes
+// Cutscene des sirÃ¨nes
 EXTEND_TOP ~%GARRICK_BCS%.bcs~ ~garrick-tt/baf/sirenes.baf~ EVALUATE_BUFFER
 
 COMPILE ~garrick-tt/baf/cutssi.baf~ EVALUATE_BUFFER
 
 // Cutscene de l'auberge de Nashkel
 COMPILE ~garrick-tt/baf/cutjna.baf~ EVALUATE_BUFFER
-// patch pour enlever la musique d'auberge par défaut dans l'auberge de Nashkel (met les champs song à 0) (la musique est remise par le script ar3701.baf / ar4801.baf)
+// patch pour enlever la musique d'auberge par dÃ©faut dans l'auberge de Nashkel (met les champs song Ã  0) (la musique est remise par le script ar3701.baf / ar4801.baf)
 COPY_EXISTING ~%Nashkel_Inn%.are~ ~override/%Nashkel_Inn%.are~
 WRITE_LONG 0xe2c ~0x0000~
 WRITE_LONG 0xe30 ~0x0000~
@@ -495,10 +498,10 @@ COPY ~garrick-tt/maps/gtt#01/gtt#01SR.bmp~ ~override~
 
 /////////////////////////////////////////////////////
 // Patch du WORLDMAP.WMP pour ajouter la
-// "rencontre aléatoire forcée"
+// "rencontre alÃ©atoire forcÃ©e"
 /////////////////////////////////////////////////////
 
-// nouveau code, plus flexible et supporte les fichiers worldmap.wmp modifiés par d'autres mods
+// nouveau code, plus flexible et supporte les fichiers worldmap.wmp modifiÃ©s par d'autres mods
 /*
 COPY_EXISTING ~worldmap.wmp~ ~override/worldmap.wmp~
 
@@ -562,7 +565,7 @@ ACTION_IF NOT GAME_IS ~bgee eet~ THEN BEGIN
 
 END
 
-// compatibilité avec Worldmap (modifie le fichier map_mods_links.tbl installé par BGT pour Worldmap, et l'un des fichiers du mod Worldmap)
+// compatibilitÃ© avec Worldmap (modifie le fichier map_mods_links.tbl installÃ© par BGT pour Worldmap, et l'un des fichiers du mod Worldmap)
 
 ACTION_IF GAME_IS ~bgt~ THEN BEGIN
 	ACTION_IF FILE_EXISTS ~worldmap/map_mods_links.tbl~ THEN BEGIN
