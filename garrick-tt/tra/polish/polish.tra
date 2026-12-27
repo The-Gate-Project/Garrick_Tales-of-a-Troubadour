@@ -1,0 +1,895 @@
+@1 = ~Garrick: Opowieści trubadura~
+@2 = ~Garrick: Tales of a Trobadour mod do BG I EE i EET~
+@3 = ~Ten mod wymaga Baldur’s Gate Trilogy.~
+@-3 = ~Ten mod wymaga BG1NPC.~
+
+// -----------------------------------------------------
+// SONGS
+// -----------------------------------------------------
+
+@4 = ~Melodia syren~
+@5 = ~Pieśń bitewna~
+@6 = ~Pijacka przyśpiewka~
+@7 = ~Ballada szalonego krasnoluda~
+
+// -----------------------------------------------------
+// ITEMS
+// -----------------------------------------------------
+
+@8 = ~Mały flet~
+
+@9 = ~Ten niewielki flet wykonano dawno temu w odległym Evermeet. Wiele lat temu został zakupiony i sprowadzony do Faerunu przez Firebeada Elvenhaira  i od tamtej pory towarzyszył mu w licznych podróżach po całym kontynencie.
+Choć na pierwszy rzut oka wydaje się zwyczajnym instrumentem, flet posiada magiczne właściwości, które sprawiają, że grający na nim bard jest lepiej odbierany przez swoją publiczność.
+
+PARAMETRY:
+
+Specjalne:
+ Raz dziennie pozwala rzucić czar Przyjaciele
+Waga: 1
+Może używać:
+ Bard~
+
+
+@10 = ~Flet z włosem driady~
+
+@11 = ~Ten niewielki flet wykonano dawno temu w odległym Evermeet. Wiele lat temu został zakupiony i sprowadzony do Faerunu przez Firebeada Elvenhaira i od tamtej pory towarzyszył mu w licznych podróżach po całym kontynencie.
+Pewna driada z Chmurnych Szczytów, wdzięczna Garrickowi za pomoc w ocaleniu jej drzewa, podarowała mu jeden ze swych włosów. Po tym, jak flet pękł wskutek niefortunnego wypadku, Garrick przewiązał instrument magicznym włosem. Od tej pory flet obdarza swego właściciela niezwykłymi zdolnościami.
+
+PARAMETRY:
+
+Specjalne:
+ Dwa razy dziennie pozwala rzucić czar Korowa skóra
+Waga: 1
+Może używać:
+ Bard~
+
+
+@12 = ~Skrzypce~
+
+@13 = ~Skrzypce to smyczkowy instrument strunowy posiadający cztery struny, płytkie pudło rezonansowe oraz podstrunnicę pozbawioną progów. Najczęściej gra się na nich przy pomocy smyczka, choć możliwa jest również palcami.
+Elfy darzą skrzypce szczególnym upodobaniem, a ich rzemieślnicy tworzą jedne z najdoskonalszych instrumentów tego typu w całym Faerunie.~
+
+
+@14 = ~Wiola wydrążonych ludzi~
+
+@15 = ~Instrument ten znany jest także jako "Skrzypce Tallowa”, ale muzycy rzadko posługują się tym określeniem, ponieważ wymawianie imienia Mikołaja Tallowa uważane jest za przynoszące pecha. Mikołaj urodził się w Bezmiarze, niedaleko High Haspur, jako syn kupca z branży artykułów gospodarstwa domowego. Z uwagi na bezustanny ruch, jaki panował w okolicy, Mikołaj poznał wiele kultur. Jednym z podróżników, których dane mu było poznać, był elficki muzyk Relev Thinriver. Relev pokazał Mikołajowi skrzypce i uczył go przez kilka lat, kiedy tak włóczył się po okolicy. Relev zauważył, że Mikołaj jest bardzo uzdolnionym dzieckiem, z szybkimi palcami, chętnym do nauki umysłem oraz pasją poznawczą. Relev spostrzegł też, że Mikołaj był niezwykle dumny i arogancki. Pomimo tych niedoskonałości Mikołaja, Relev nauczył go wszystkiego, co sam umiał.
+
+Po tym, jak banda orków zamordowała Releva, Mikołaj zaczął ćwiczyć na własną rękę wędrując po Bezmiarze. Mimo swych podróży zawsze wracał do samotnych szczytów w miejscu swych urodzin. Z uwagi na swój nieprawdopodobny talent i pełne pasji spektakle, stał się sławny na całym Bezmiarze, na południowym Morzu Księżycowym i w Sembii. Wreszcie wieści o młodym dumnym wirtuozie dotarły do uszu mieszkającego niedaleko bandziora z Calaunt, Straszliwego Ghona. Kiedy Straszliwy wraz ze swoją bandą podróżowali Przełęczą Elfiej Krwi, zatrzymali się w gospodzie Pod Opancerzonym Elfem i zażądali, aby Mikołaj, który akurat tam siedział i wraz z ojcem spożywał obiad, zagrał coś dla nich.
+
+Mikołaj odmówił. Nazwał Straszliwego i członków jego bandy cuchnącymi bękartami, a następnie spróbował wyjść z godnością. Straszliwy jednakże zaatakował jego dumę, twierdząc, że Mikołaj boi się grać ponieważ przez swój brak talentu zostanie wyrzucony z gospody. Mikołaj odparował, że jego umiejętności są tak wielkie, że potrafiłby wskrzesić zmarłych z grobów. Zadowolony z takiego wyzwania Straszliwy Ghon błyskawicznie chwycił ojca Mikołaja i zamordował go ciosem w samo serce. Kiedy kilku innych mieszkańców wioski usiłowało temu przeszkodzić, zostali zamordowani przez bandytów Straszliwego Ghona.
+
+Straszliwy Ghon prowokująco stanął nad zwłokami ojca Mikołaja i tak rzekł: „No co, zapomniałeś języka w gębie, grajku?” Bez słowa Mikołaj wyjął smyczek i skrzypce spod pachy i zaczął grać melodię, jakiej jeszcze mieszkańcy High Haspur nie słyszeli, i jakiej nikt w Faerunie nigdy już nie usłyszy. Mikołaj grał z nieodpartą pasją i zacięciem. Świadkowie powiadali później, że był podobny do szaleńca bijącego po strunach z szybkością, której nikt nie był w stanie sobie wyobrazić. Gdy Mikołaj doszedł już do punktu kulminacyjnego swego szaleńczego utworu, wówczas Straszliwy Ghon i jego banda z przerażeniem patrzyli, jak dusze mężczyzn i kobiet, których właśnie pozabijali, powstają z martwych ciał i rzucają się z przeraźliwymi okrzykami na swych morderców. Bandyci zginęli straszliwą śmiercią, zmrożeni cieniami swych ofiar. Sam Mikołaj grał dalej, tańcząc po ulicach i pastwiskach swej rodzinnej krainy, dopóki każdy mężczyzna, każda kobieta, każde dziecko i każde zwierzę kiedykolwiek tam pochowane nie powstały z martwych i dreptały w miejscu. Wreszcie Mikołaj ze swą muzyką zniknął w daleko położonej dolinie, wchodząc w pas mgły, która tajemniczo zniknęła tak szybko, jak się pojawiła.
+
+Legendy mówią o tym, że w zamglone noce duch Mikołaja Tallowa powraca do swej rodzinnej krainy, grając na upiornych skrzypcach, a tłum zmartwychwstańców pląsa za nim w poświacie księżyca.
+
+PARAMETRY:
+
+Specjalne:
+ Raz dziennie przywołuje 1K4 Cienie do ataku na wybrany cel.
+Może używać:
+ Bard~
+
+
+@16 = ~Zniszczone skrzypce~
+
+@17 = ~Te skrzypce są w opłakanym stanie. Struny są przecięte lub całkowicie ich brak, a drewno w wielu miejscach jest popękane i zniszczone.
+Mimo to na krawędziach instrumentu dostrzegasz drobne runy – skrzypce były (a może wciąż są?) magiczne.
+Możliwe, że ktoś zdołałby je naprawić.~
+
+@18 = ~Kolczyk Tenyi~
+
+@19 = ~Ten kolczyk został podarowany Garrickowi przez Tenyę, kapłankę Umberlee, w dowód wdzięczności za okazaną pomoc.
+Zamieszkuje go niewielki duch ze Sfery Żywiołu Wody, co tłumaczy jego magiczne właściwości. Duch zdaje się być szczególnie przywiązany do Garricka.
+
+PARAMETRY:
+
+Specjalne:
+ +1 do Inteligencji
+ -1 do Mądrości
+ +10 do Wiedzy
+ Trzy razy dziennie pozwala rzucać czar Sanktuarium
+ Przedmiot przeklęty
+Może używać:
+ Garrick~
+
+@20 = ~Pocałunek driady~
+
+@21 = ~Pocałunek driady
+(Nekromancja)
+Poziom: 2
+Zasięg: 3 metry
+Czas działania: trwały
+Czas rzucania: 5
+Obszar działania: wskazana istota
+Rzut obronny: brak
+
+Czar ten przyzywa gniew leśnej strażniczki, driady, który spada na wybrany cel, zadając 8 punktów obrażeń.
+Rzucony na sojusznika, czar leczy 8 punktów obrażeń oraz usuwa wszelkie rany cielesne. Leczenie to nie działa na istoty niematerialne, nieumarłych ani byty pochodzące z innych sfer.~
+
+@22 = ~Wola Umberlee~
+// -----------------------------------------------------
+// DIALOGS (selected)
+// -----------------------------------------------------
+
+// New song
+@100 = ~UWAGA: Garrick nauczył się nowej pieśni. Aby z niej skorzystać, wybierz ją z menu zdolności specjalnych, a następnie użyj przycisku domyślnego, by aktywować pieśń barda.
+
+Aby powrócić do standardowej pieśni barda, wybierz „Pieśń bitewną” w menu zdolności specjalnych.~
+
+// Gosse – Friendly Arm Inn
+
+@101 = ~Hej, hej, hej!... patrzcie no, bard! Hip! Przyszedłeś nam zagrać, co? *uurrrghhh*~
+
+@102 = ~Eee... Cóż, panie, muszę przyznać, że...~
+
+@103 = ~Aaa, to jest... *beka* to jest... co? Świetne! Ja też potrzebuję muzyki!~
+
+@104 = ~Panie, obawiam się, że nie mam teraz czasu. Moi towarzysze i ja...~
+
+@105 = ~Czekaj, mówię! Jak nie wiesz, to ja ci pokażę... siadaj, bierz kufel *beka* i... i... i słuchaj uważnie starego Gosse’a. Jak to było... ju-już?~
+
+@106 = ~Przepraszam panie, ale muszę odmó...~
+
+@107 = ~SIEDŹ TU i PIJ, mówię ci!~
+
+@108 = ~(Mężczyzna nalewa Garrickowi kolejne piwo, po czym zaczyna śpiewać coś, co brzmi jak nieskładna piosenka. Z tego, co udaje ci się zrozumieć, opowiada o sprośnych przygodach niedźwiedzia, który po wizycie u xvarta gubi drogę powrotną).~
+
+@109 = ~Ja... eee... muszę powiedzieć, że to było... było... BYŁO! bardzo... interesujące, mój drogi kompanie *czka*. Ale teraz będę musiał iść... t-t-teraz. Gdzie ja położyłem moje pergaminy...~
+
+@110 = ~Nie ufaj niedźwiedziom, bardzie! Są bardziej napalone, niż ktokolwiek mógłby sobie wyobrazić! I WRUU... WRRIII... WREDNE!~
+
+@111 = ~Będę... *czka*... uważał!~
+
+@112 = ~Dostępna nowa pieśń: Pijacka przyśpiewka~
+
+@113 = ~No... skoro nalegasz... *Garrick wychyla kufel jednym haustem*~
+
+
+// Dialog with Firebead
+
+// Firebead Elvenwłos – rozmowa o flecie
+
+@120 = ~Panie, chciałbym...~
+
+@121 = ~Tak, młodzieńcze?~
+
+@122 = ~Ten flet... to chyba elfickie rzemiosło? Pochodzi z Evermeet?~
+
+@123 = ~Hę? Ach, tak! Tak, rzeczywiście. Skąd wiedziałeś?~
+
+@124 = ~Ja... to znaczy... niezwykle interesują mnie instrumenty elfów. Te drobne runy po bokach – nie da się ich nie zauważyć. Wykonanie jest... niezwykłe! Nikt nie dorównuje elfom w sztuce, a w muzyce... no, w muzyce w szczególności! Gdybym tylko potrafił grać tak jak wy, panie!~
+
+@125 = ~Tak, przyznaję, że zwykle wyróżniamy się w sztukach pięknych. Pamiętam czasy, gdy potrafiłem wydobywać z tego fletu naprawdę piękne melodie. Byłem z tego czasu znany na całym Wybrzeżu Mieczy! Ach... młodość. Błogosławiony to był czas. Niestety, dziś moja zręczność i technika nie są już takie, jak dawniej. Nie ma szans, żebym grał tak dobrze, jak kiedyś...~
+
+
+
+
+@126 = ~Och! Bardzo mi przykro, panie. To ogromna strata... dla świata. Naprawdę.~
+// Kagain
+@127 = ~Och, tak, STRASZLIWA tragedia...~
+
+@128 = ~Twoje współczucie mnie porusza, chłopcze. Jak masz na imię? Też jesteś muzykiem?~
+
+@129 = ~Tak, panie! Jestem Garrick. Grałem kiedyś w trupie Trubadurzy Wiatru. Występowaliśmy w wielu miastach – w Neverwinter, we Wrotach Baldura... Oczywiście było to, nim spotkałem tego oto poszukiwacza przygód!~~Tak, panie! Jestem Garrick. Grałem kiedyś w trupie Trubadurzy Wiatru. Występowaliśmy w wielu miastach – w Neverwinter, we Wrotach Baldura... Oczywiście było to, nim spotkałem tę oto poszukiwaczkę przygód!~
+
+@130 = ~Jak na tak młody wiek, wiele już widziałeś. Na jakim instrumencie grasz?~
+
+@131 = ~Cóż, najbardziej lubię lirę, bo doskonale współgra z moim ... no... głosem, ale nauczyłem się też grać na skrzypcach i potrafię coś zagrać na kilku instrumentach dętych. Niestety, żaden z nich nie dorównuje twojemu okazowi... *wzdycha*~
+
+@132 = ~*Firebead uśmiecha się* Garricku, cieszę się, że poznałem tak uroczego młodzieńca z prawdziwą pasją do sztuki. Brakuje mi dźwięku tego fletu... dźwięku mojej młodości... Czy zechciałbyś coś dla mnie zagrać?~
+// Viconia
+@133 = ~Na Shar! Znowu to samo...~
+
+@134 = ~Eee... ja... panie? Na pewno?~
+
+@135 = ~Tak, tak, ty! Chyba że gdzieś tu ukrywa się inny Garrick?~
+
+@136 = ~N-nie, panie... nie widzę tu żadnego innego Garricka. Chcesz posłuchać czegoś konkretnego?~
+
+@137 = ~Nie, mój chłopcze. Zagraj cokolwiek zechcesz. Wystarczy, że znów usłyszę słodki dźwięk fletu.~
+
+@138 = ~Dobrze. Cóż, ja... ja spróbuję.~
+@139 = ~(Garrick bierze mały flet. Jego dłonie drżą, a na twarzy maluje się niepewność, gdy przykłada instrument do ust. Zaczyna grać – najpierw spokojnie, kojąco, po chwili jednak muzyka nabiera rytmu. Początkowe wahanie ustępuje, Garrick gra coraz szybciej, a ty masz wrażenie, jakby jego palców było więcej, niż powinno).~
+
+@140 = ~(Niezależnie od tego, co pierwotnie zamierzał zagrać, Garrick zaczyna improwizować, dodając kolejne nuty do melodii. Powstaje naprawdę piękny i dość oryginalny utwór, w którym wolne fragmenty przeplatają się z szybszymi. Twoje myśli błądzą wraz z dźwiękami muzyki i zaczynasz rozmyślać o niedawnych wydarzeniach. Gorion był ostrożnym, metodycznym ojcem i kochał cię na swój sposób, choć nie pamiętasz, by szczególnie cenił muzykę).~
+
+@141 = ~(Zapewne miał na to niewiele czasu... większość wolnych chwil poświęcał zgłębianiu sztuk tajemnych... niestety, nawet jego niemała potęga nie wystarczyła, by ocalić go przed zabójcą. W istocie, gdy się nad tym zastanowić, wydawał się dość obojętny na...)~
+
+@142 = ~(Twoje myśli przerywa nagły koniec melodii oraz oklaski Firebeada). Dobrze, mój chłopcze, bardzo dobrze! Masz prawdziwy talent!~
+
+@143 = ~*Garrick rumieni się* D-dziękuję, panie. Szczerze mówiąc, nigdy jeszcze nie grałem tak dobrze. Wręcz wydawało mi się, że to raczej zasługa fletu niż moja. Ja nie...~
+
+@144 = ~Nonsens, mój chłopcze, nonsens! Nie ma potrzeby być tak skromnym. Trzeba być dumnym ze swoich talentów! Zagrałeś przepięknie – prawdziwa uczta dla uszu!~
+
+
+// Jaheira
+@145 = ~Dziękuję za tę muzyczną chwilę, Garricku. To było naprawdę piękne.~
+@146 = ~Tak... naprawdę piękne.~
+@147 = ~Ach, ileż to wspomnień przywołuje! Garricku, ten flet zasługuje na to, by znów zabrzmieć w twoich rękach – a ty w nim. U mnie tylko zbiera kurz. Tobie posłuży znacznie lepiej. Zrób mi tę przyjemność i weź go, graj na nim i zachwycaj swoją publiczność..~
+@148 = ~Co? Ja, panie?! Ale to przecież elficki flet z Evermeet! Ja nie mogę...~
+@149 = ~Nie możesz odmówić, mój chłopcze. Weź go i spraw staremu elfowi trochę radości.~
+@150 = ~No cóż... ja...~
+@151 = ~A więc postanowione. Powierzam go tobie. Dbaj o niego, dobrze? Służył mi wiernie przez całe życie. Nie chciałbym, by spotkało go coś złego.~
+@152 = ~Ja... ja... dobrze, panie. Może pan na mnie liczyć! Będę niezwykle ostrożny! Będę pilnował go dniem i nocą, ja...~
+@153 = ~Dziękuję ci, mój chłopcze. Z całego serca dziękuję. Życzę wam wszystkim powodzenia w podróży. Niech szczęście zawsze wam sprzyja.~
+
+// Imoen
+@154 = ~Nie mogę uwierzyć, że to naprawdę był Garrick! <CHARNAME>, on może z nami zostać na zawsze, prawda?~
+
+// Driada 1 – flet i włos
+
+@170 = ~To my dziękujemy tobie, leśna istoto. Już sama możliwość podziwiania twego piękna jest dla nas nagrodą. Mój flet będzie czerpał z tej inspiracji przez długie tygodnie!~
+
+@171 = ~Twoje słowa brzmią miło, człowieku. Nie chcę jednak, byś wysławiał mnie instrumentem powstałym ze śmierci drzewa...~
+
+@172 = ~J-ja... muszę przyznać, że nie znam pochodzenia tego fletu, pani. Wykonały go elfy z Evermeet, lecz nie wiem, skąd pochodzi drewno...~
+
+@173 = ~Elfy są bardziej wrażliwe na naturę niż większość ras... Evermeet, mówisz? Czy mogę obejrzeć ten flet?~
+
+@174 = ~Wykonano go z drewna gruszy. Drzewo obumarło naturalnie, zanim użyto jego drewna – nie zaznało bólu ani cierpienia. Elfy okazują wielki szacunek naturze. Właściwym jest korzystać jedynie z drewna drzewa, które dopełniło swego cyklu.~
+
+@175 = ~To... to dobrze wiedzieć. Uspokaja mnie myśl, że nie trzeba było ścinać pięknej gruszy, bym mógł grać. Moje pieśni będą jeszcze piękniejsze!~
+
+@176 = ~*driada uśmiecha się* Rzadko spotyka się tak wrażliwego człowieka. Większość twojego gatunku goni za sprawami materialnymi... Pozwól, że obdarzę cię czymś wyjątkowym.~
+
+@177 = ~*driada wyrywa jeden ze swych włosów i podaje go Garrickowi* Owiń nim flet. W jego wnętrzu kryje się pęknięcie, którego nie dostrzegasz. Ten dar pomoże ci na wiele sposobów, a w podróży pamiętaj o darach Lasu, z których czerpiesz dla swej muzyki. Żegnaj, bardzie.~
+
+
+// Driada 2 – pieśń i czar
+
+@180 = ~Witajcie, śmiertelnicy.~
+
+@181 = ~Bardzie, od naszego ostatniego spotkania często o tobie myślałam. Mam coś dla ciebie... to kawałek skóry, na którym pewien ludzki mag zapisał pieśń, twierdząc, że jest „magiczna”. Biedak był mną całkowicie zafascynowany... choć nie zrobiłam nic, by wzbudzić w nim to uczucie. Zachowanie śmiertelników nigdy nie przestanie mnie zadziwiać.~
+
+@182 = ~Jeśli zechcesz, mogę ci ją zaśpiewać. W słowa wpleciono inkantacje czaru. Może okaże się dla ciebie bardziej przydatna, niż była dla mnie.~
+
+@183 = ~T-tak, pani! Już... już biorę pióro i pergamin.~
+
+@184 = ~Nowy czar: Pocałunek driady~
+
+
+// Garrick pisze „Balladę Szalonego Krasnoluda”
+@190 = ~Ta historia jest wyjątkowo tragiczna i nie żal mi, że dobiegła końca. Po wypełnionym przygodami życiu, próby zamachów ze strony sobowtórów, morderstwo, śmierć i zabijanie wciąż na nowo... twarze bliskich... Nic dziwnego, że Durlag popadł w obłęd. Nieszczęścia tego biednego krasnoluda doprowadziłyby do łez nawet czarta z najgłębszych czeluści Dziewięciu Piekieł!~
+
+@191 = ~A pomyśleć, że zostanie zapamiętany jako chciwy krasnolud, który bez skrupułów zamordował swoich bliskich i był opętany żądzą bogactwa... Przecież w jednym życiu wycierpiał więcej, niż inni przez tysiąc! Moim obowiązkiem jest naprawić tę niesprawiedliwość. Napiszę pieśń ku czci jego pamięci!~
+
+// Yeslick
+@192 = ~To bardzo dobry pomysł, Garricku. Być może pomoże to duszy Durlaga zaznać należnego jej spokoju.~
+
+@193 = ~Gotowe! Udało się! Moja pieśń ku czci Durlaga jest skończona! Nazwałem ją „Balladą szalonego krasnoluda”. Muszę przyznać, że jestem z niej całkiem zadowolony! Chcesz jej posłuchać?~
+
+// Yeslick
+@194 = ~Brawo, Garricku. Z przyjemnością wysłucham tego, co stworzyłeś.~
+
+@195 = ~<CHARNAME>?~
+
+@196 = ~Dobrze. Posłuchajmy pieśni, Garricku.~
+
+@197 = ~Raz, dwa, trzy!~
+
+@198 = ~Naprawdę sądzisz, że nie mamy nic lepszego do roboty, niż słuchanie twojej muzyki?~
+
+@199 = ~Eee... no... ja... Dobrze. W porządku. Ruszajmy dalej. *wzdycha*~
+
+@200 = ~Nowa pieśń dostępna: Ballada szalonego krasnoluda~
+
+// Przerywnik – syreny
+@210 = ~...~
+
+@211 = ~Szeptem: ich pieśń jest tak urzekająca. Trudno uwierzyć, że za tym pięknem i harmonią kryje się śmierć niezliczonych żeglarzy... pożartych... fuj!~
+
+@212 = ~Cóż za niezwykłe widowisko. Dzięki ci, Tymoro, za tę chwilę!~
+
+@213 = ~Nowa pieśń dostępna: Melodia syren~
+
+// Syreny – Świątynia Poranka
+@220 = ~Syreny to naprawdę piękne istoty. Mówią, że ich uroda i pieśń potrafią doprowadzić do obłędu nawet najmędrszych z ludzi. Gdybyśmy mieli czas, moglibyśmy zostać tu na chwilę i posłuchać ich śpiewu. Ale cóż... przygoda bywa wymagającą panią.~
+
+// Syreny – Latarnia
+@230 = ~Może zobaczymy syreny! Choć podejrzewam, że tutaj będą znacznie bardziej agresywne niż przy Świątyni Pieśni Poranka.~
+
+// Mapa losowa
+@240 = ~Ciało tego człowieka było w złym stanie, jeszcze zanim wilki zaczęły je rozszarpywać. Ustalenie przyczyny jego śmierci będzie trudne.~
+
+// Faldorn
+@241 = ~To dziwne. Ten człowiek wygląda na barbarzyńcę... z Doliny Lodowego Wichru na dalekiej północy! Nie widzę żadnych znaków, które pozwoliłyby określić, do jakiego plemienia należał. Co mogło sprowadzić go tak daleko od domu? Ojcze Dębów! Co zmusiło go, by zapuścił się aż tak daleko na południe?~
+
+// Garrick widzi skrzypce
+@242 = ~Och, nie! Spójrzcie tylko! Te skrzypce zostały doszczętnie zniszczone! Kto mógł zrobić coś takiego z instrumentem?! Spójrzcie na jakość tego drewna! A te drobne runy wzdłuż krawędzi... <CHARNAME>, to nie jest pierwszy lepszy instrument. Te skrzypce są cenne. Musimy coś zrobić, żeby je naprawić! Pozostawienie ich w takim stanie byłoby niewybaczalną zbrodnią!~
+
+// Dialog z Thalantyrem o skrzypcach
+@250 = ~Niedawno znaleźliśmy skrzypce... w bardzo złym stanie. Myślisz, że mógłbyś je naprawić?~
+
+@251 = ~Skrzypce, powiadasz? Pokaż mi je.~
+
+@252 = ~*Thalantyr ogląda skrzypce* Ach... musiał to być niegdyś piękny instrument. Niestety, nie posiadam wiedzy potrzebnej do naprawy skrzypiec, a tym bardziej – skrzypiec magicznych, bo te bez wątpienia takie są. Będziecie musieli znaleźć kogoś bardziej biegłego ode mnie. I zanim zapytasz – nie, nie znam nikogo, kto mógłby się tym zająć.~
+
+@253 = ~Szkoda. Mimo wszystko dziękujemy za pomoc.~
+
+// Dialog with Toubazar Drin about the violin Halbazzer
+
+@260 = ~Moi towarzysze i ja znaleźliśmy stare skrzypce. Są magiczne, ale w bardzo złym stanie. Znasz kogoś, kto mógłby je naprawić?~
+
+@261 = ~Pokażcie... Ach, tak – te skrzypce bez wątpienia widziały lepsze dni. Niestety, nie potrafię naprawiać instrumentów muzycznych, a już na pewno nie magicznych. Znam jednak kogoś, kto mógłby się tego podjąć. Jest tylko jeden problem... to artysta, a jego praca nie należy do tanich. Sądząc po stanie skrzypiec, zażąda dwudziestu tysięcy sztuk złota. Ani monety mniej.~
+
+@262 = ~To bardzo dużo, ale zgadzam się. Oto dwadzieścia tysięcy sztuk złota.~
+
+@263 = ~Dziękuję. Zaniosę skrzypce do mojego znajomego jeszcze dziś. Naprawa powinna potrwać około dziesięciu dni.~
+
+@264 = ~To stanowczo za drogo! Nie zapłacę takich pieniędzy za instrument muzyczny!~
+
+@265 = ~Wasz wybór i wasz instrument. Wróćcie, jeśli zmienicie zdanie.~
+
+@266 = ~W tej chwili nie mam tyle złota.~
+
+@267 = ~W takim razie wróćcie, gdy będziecie je mieli – o ile nadal będziecie zainteresowani.~
+
+@268 = ~W sprawie moich skrzypiec...~
+
+@269 = ~Mój przyjaciel jeszcze nie skończył naprawy. Mówiłem, że zajmie to dziesięć dni, prawda?~
+
+@270 = ~Tak, pamiętam. Chcecie je naprawić. Macie dwadzieścia tysięcy sztuk złota?~
+
+@271 = ~Tak, oto one.~
+
+@272 = ~Nie.~
+
+@273 = ~Marnujecie tylko swój czas... i mój. Wróćcie, gdy będziecie gotowi.~
+
+@274 = ~Witajcie. Mój przyjaciel właśnie oddał wasze skrzypce. Spójrzcie... prawdziwe dzieło sztuki.~
+
+// Garrick
+
+
+@275 = ~<CHARNAME>! Spójrz tylko! Ten instrument rzeczywiście jest niezwykły – czuję, jak pulsuje w nim magia. Dotknij smyczka... a sam to poczujesz.~~<CHARNAME>! Spójrz tylko! Ten instrument rzeczywiście jest niezwykły – czuję, jak pulsuje w nim magia. Dotknij smyczka... a sama to poczujesz.~
+
+// Nashkel – karczmarz
+@280 = ~Ty i twoi towarzysze narobiliście mi w karczmie niezłego bałaganu, mistrzu bardzie!~
+
+@281 = ~Zajmowaliśmy się tylko swoimi sprawami, karczmarzu. Nie wiemy, dlaczego tamta kobieta nas zaatakowała.~
+
+@282 = ~Phi! Mów, co chcesz... Długo zamierzacie zostać w Nashkel?~
+
+@283 = ~Nie wiem. Jesteśmy tu, by zbadać problemy w kopalniach.~
+
+@284 = ~Ach! To pewnie nie zabawicie tu zbyt długo! Nie jesteście pierwsi, którzy próbowali zbadać kopalnie, i na pewno nie ostatni. Wielu głupców zeszło w głąb... i nigdy nie wróciło! Na twoim miejscu bym tam nie schodził! Mówią, że martwi powstali z grobów i krążą po szybach... Mówią, że są tam demony... albo coś gorszego... A do tego wszystkiego wisząca w powietrzu wojna z Wrotami Baldura – nastroje w mieście są naprawdę ponure.~
+
+@285 = ~Tym bardziej mam szczęście, że stoi przede mną bard! Przydałoby się trochę ożywić to miejsce. Co powiesz, mistrzu bardzie? Zagrasz dziś wieczorem w mojej karczmie? Ludzie naprawdę potrzebują czegoś na poprawę humoru... a coś nowego i świeżego bardzo by się przydało! Potraktuj to jako zapłatę za szkody, które wyrządziliście... i za to ciało, którym muszę się zająć! Nie wspominając już o tym, że poświadczę na waszą korzyść, gdy władze przyjdą badać sprawę!~
+
+@286 = ~Eee... no... nie wiem. <CHARNAME>? Co o tym myślisz?~
+
+@287 = ~Myślę, że to dobry pomysł. Odrobina sympatii miejscowych może się nam kiedyś przydać.~
+
+@288 = ~Nie, Garricku. To zwróci na nas niepotrzebną uwagę. Mamy na karku zabójców... a to tylko skomplikuje sprawę kopalni. Wybacz, karczmarzu, ale naprawdę nie mamy na to czasu.~
+
+@289 = ~Hmf! Jak chcecie!~
+
+@290 = ~Hurra!~
+
+@291 = ~(Oklaski!)~
+
+@292 = ~Brawo!~
+
+@293 = ~Ach, cóż za wspaniała publiczność, prawda?! Ludzie się śmieją, są zadowoleni – tego właśnie brakowało pod tym dachem! Sukces, prawdziwy sukces, wszystko dzięki wam! Tysiąckrotne dzięki, szlachetni dobrodzieje! Dzisiejszy nocleg macie za darmo! A do tego zniżkę na jadło i napitki! Chodźcie, pokażę wam pokoje – sam je wam przygotuję, a wy możecie spokojnie zjeść!~
+
+@294 = ~Mamo, to prawdziwy bard?~
+
+@295 = ~Ciii... już zaczyna!~
+
+@296 = ~Bądźcie rozsądni! Nie wyjeżdżajcie po w nocy! Ludzie mówią, że po zmroku dzieją się tu dziwne rzeczy...~
+
+@297 = ~Co możesz mi dziś zaoferować?~
+
+@298 = ~Na razie niczego nie potrzebuję.~
+
+
+// Dialog z Larriaz
+@300 = ~Błogosławieństwo Larriaz~
+
+@301 = ~Larriaz, ja... ja miałem okazję usłyszeć pieśni twoich sióstr... na południe od Candlekeep. Jeśli to może przynieść ci ulgę, zaśpiewam razem z tobą...~
+
+@302 = ~Ty... ty... uczynisz to dla Larriaz, człowieku? Dlaczego?~
+
+@303 = ~Jeśli taka jest twoja wola – tak. Chcę jedynie ulżyć twojemu cierpieniu... Jeśli nie pragniesz naszej pomocy, odejdziemy w pokoju.~
+
+@304 = ~C-co...? Larriaz przyjmuje twoją propozycję... możesz śpiewać z Larriaz, człowieku.~
+
+@305 = ~(Garrick cicho nuci pieśń, którą wcześniej słyszał w wykonaniu syren).~
+
+@306 = ~Dziękuję... że nie pozwoliłeś Larriaz umrzeć w samotności... Niech Morze zapamięta dobroć, jaką okazałeś jego córkom... gdziekolwiek się udasz... i niech odpłaci ci tym samym...~
+
+// Garrick, po Aec'Letecu
+@310 = ~Na bogów, nigdy bym nie uwierzył, że to możliwe! Pokonaliśmy potężnego demona i powstrzymaliśmy go przed szerzeniem śmierci i zniszczenia w Faerunie! To dzień świętowania! Będę opiewał nasz czyn we wszystkich karczmach i tawernach Wybrzeża!~
+
+// Pieśni Garricka – objaśnienia
+
+@320 = ~Garricku, opowiedz mi coś o pieśniach, które znasz.~
+
+@321 = ~O której z nich chciałbyś dowiedzieć się więcej?~~O której z nich chciałabyś dowiedzieć się więcej?~
+
+@322 = ~Interesuje mnie „Pieśń bitewna”.~
+
+@323 = ~Powiedz coś o „Melodii syren”.~
+
+@324 = ~Nurtuje mnie „Pijacka przyśpiewka”.~
+
+@325 = ~Chcę usłyszeć o „Balladzie szalonego krasnoluda”.~
+
+@326 = ~To... to tradycyjna pieśń bitewna. Zna ją niemal każdy bard, który choć trochę liczy się w tej części Faerunu. Dodaje odwagi tym, którzy jej słuchają.~
+
+@327 = ~Eee... to dość trudna pieśń, zwłaszcza dla mężczyzny. Trzeba naśladować tony i barwę głosu syren. Chyba... chyba całkiem nieźle mi to wychodzi. Melodia pozwala wpłynąć na umysły tych, którzy chcą nas skrzywdzić, choć efekt trwa krótko.~
+
+@328 = ~No cóż... powiedzmy, że nauczyłem się jej od pewnego pijaka w Gospodzie „Pod Pomocną Dłonią”. Trochę zmieniłem słowa i melodię... Nie jestem pewien, czy tekst nadaje się dla uszu wszystkich. Pieśń wprawia sojuszników w szał, ale... eee... trudno wtedy o skupienie.~
+
+@329 = ~Piękne słowa, prawda? Napisałem ją po naszej wyprawie do Wieży Durlaga. Chciałem, by świat poznał jego prawdziwą historię. Wierzę, że Durlag docenia to z zaświatów, bo gdy śpiewam tę balladę, na naszych wrogów spada klątwa.~
+
+@330 = ~Dobrze. Dziękuję, Garricku.~
+
+// Tenya
+
+@340 = ~<CHARNAME>, wygląda na to, że sprawa jest znacznie bardziej złożona, niż nam powiedziano. Pani, zrobimy wszystko, co w naszej mocy, by ci pomóc. Daję słowo.~
+// Tenya – po zadaniu z rybakami (1)
+@341 = ~Słodka pani, rybacy nie żyją. Twoja matka została pomszczona. Wiesz już, co zamierzasz zrobić dalej?~
+
+@342 = ~Słodka pani, odzyskaliśmy misę, którą ci skradziono. Mam nadzieję, że twoja matka zazna teraz spokoju. Jeśli pozwolisz, pomodlę się za nią. Co zamierzasz zrobić dalej?~
+
+@343 = ~Umberlee jest teraz moją matką... i jest bardzo, bardzo zadowolona. Co zrobię? Ruszę do Wrót Baldura~
+
+@344 = ~Ale jak zamierzasz żyć bez matki, zupełnie sama, w tak młodym wieku? To... to nierozsądne. Proszę, weź chociaż trochę złota.~
+
+@345 = ~*Tenya uśmiecha się* Jesteś miły. Jak masz na imię? Dlaczego oferujesz pomoc obcej osobie?~
+
+@346 = ~Jestem Garrick, znany bard Wybrzeża Mieczy! Pragnę jedynie pomóc, z całym należnym szacunkiem. Jeśli mógłbym uczynić jeszcze coś, by ci dopomóc, zwłaszcza w s...~
+
+@347 = ~*Tenya śmieje się* Cóż, Garricku, to bardzo miłe z twojej strony, ale moje siostry przyjmą mnie z otwartymi ramionami. A Umberlee doskonale potrafi bronić swoich córek – nawet bez pomocy przystojnego barda o bystrym umyśle.~
+
+@348 = ~*Garrick czerwieni się* A-ale ja myślałem, że...~
+
+@349 = ~Jednak twoja dobroć zasługuje na nagrodę. *Tenya zdejmuje kolczyk z lewego ucha i podaje go Garrickowi* Proszę... dla ciebie... jako wyraz wdzięczności. Niech zawsze ci o mnie przypomina.~
+
+@350 = ~Ja... twoje... ja... twoje oczy są takie niebieskie. To wszystko jest bardzo dziwne i...~
+
+@351 = ~*Tenya mówi cicho* Czy wiesz, gdzie znajduje się Dom Królowej Mórz, Garricku?~
+
+@352 = ~C-co? Ja... tak, widziałem go już przy Bramie. Ty...~
+
+@353 = ~Jeśli zechcesz zobaczyć mnie ponownie... będę tam... czekać... z niecierpliwością.~
+
+@354 = ~Ja... tak... ja też. Ty... ty chyba nie jesteś zwykłą młodą dziewczyną, prawda?~
+
+@355 = ~*dziwnie się śmieje* No niekoniecznie. Ty i twoi towarzysze byliście doskonali, a Królowa Mórz was wynagrodzi... w swoim czasie.~
+
+@356 = ~*Garrick zdaje się być pogrążony w myślach*~
+
+@357 = ~Garricku, wszystko w porządku? O co w tym wszystkim chodziło?~
+
+@358 = ~Ja... ja nie wiem. Myślisz, że rzuciła na mnie jakiś czar?!~
+
+// Imoen
+@359 = ~Nie wiem, ale ten śmiech był naprawdę niepokojący!~
+
+// Kagain
+@360 = ~Nie wyglądało, by w ogóle potrzebowała magii... *wybucha śmiechem*...~
+
+// Eldoth
+@361 = ~Jesteś kompletnym idiotą. Nie mam zamiaru zginąć przez wybryki tego kretyna!~
+
+// Minsc
+@362 = ~Mam nadzieję, że Boo łaskawie to wyjaśni, bo ja nie zrozumiałem wszystkiego. Boo?~
+@363 = ~*piip!*~
+@364 = ~Eee... dzięki, Boo.~
+
+// Jaheira
+@365 = ~Lepiej miej się na baczności, Garricku. Ty także, <CHARNAME>. Ta Tenya może nie być tym, za kogo się podaje.~
+
+// Xan
+@366 = ~Jesteśmy zgubieni! Po tym wszystkim, co zrobiliśmy, zwracamy na siebie uwagę Umberlee! Pozostaje nam tylko położyć się i czekać na śmierć...~
+
+@367 = ~Naprawdę chciałbym, byś choć raz przestał marudzić, Garricku. Zamilcz.~~Naprawdę chciałabym, byś choć raz przestał marudzić, Garricku. Zamilcz.~
+
+@368 = ~Nie wiem, Garricku. Mam nadzieję, że nie.~
+
+@369 = ~Nie mam pojęcia, ale to było bardzo sprytne, Garricku. Sojusz z boginią może okazać się użyteczny. Liczę na to, że rozwiniesz tę... znajomość.~
+
+@370 = ~<CHARNAME>?~
+
+@371 = ~Kapłanka Umberlee
+
+„Kapłanka”, którą mieliśmy zabić okazała się zaledwie 12-letnim dzieckiem. Mówi, że rybacy, którzy nas wynajęli zabili jej matkę. Powinniśmy poważnie z nimi o tym porozmawiać w jej imieniu.~
+
+@372 = ~Do zobaczenia, Garricku.~
+
+// Tenya 2 – Wrota (Świątynia Umberlee)
+@399 = ~Chcielibyśmy zobaczyć się z kapłanką Tenyą.~
+
+@400 = ~Witaj, Garricku. Witaj w Domu Umberlee. Cieszę się, że cię widzę.~
+
+@401 = ~Witaj, Tenyo. Ja... też się cieszę. Chyba.~
+
+@402 = ~„Chyba”? Ach tak... eee... porozmawiamy później... Muszę cię jednak poinformować, że Królowa Mórz ma wobec ciebie plany... wielkie plany... Och, gdzie moje maniery! <CHARNAME>! Witam również ciebie. Modlę się, by bogini Umberlee miała was w swej opiece. To Dom Umberlee – ona widzi wszystko... a zwłaszcza ciebie.~
+
+@403 = ~Chyba nie rozumiem... próbujesz mnie uspokoić, czy też właśnie mi grozisz, kapłanko?~
+
+@404 = ~Sam nie wiem, czy to dobra wiadomość, że Umberlee ma wobec mnie „wielkie plany”.~
+
+@405 = ~*Tenya ignoruje twoją uwagę* Garricku, nie masz powodów do obaw. Pozwól, że wyjaśnię.~
+
+@406 = ~„Zwłaszcza mnie”? Dlaczego?~
+
+@407 = ~Ludzie tacy jak ty sieją spustoszenie i zniszczenie, zostawiając za sobą stosy trupów... Czyż nie jest rzeczą właściwą, by bogowie mieli was na oku?~
+
+@408 = ~Nie jestem pewien, czy podoba mi się myśl, że Umberlee mnie obserwuje. Zwłaszcza, jeśli ma wobec mnie jakieś plany...~
+
+@409 = ~Garricku, nie masz powodów do obaw. Pozwól, że wyjaśnię.~
+
+@410 = ~Poszukiwacze przygód tacy jak wy... zawsze gotowi bronić swego pojęcia „dobra”, nawet mieczem... Zawsze gotowi zabijać „zło” w imię waszej „wyższej” moralności. Jakbyście mieli prawo to oceniać! Jakby wasze opinie stanowiły prawdy obowiązujące wszystkich – wszędzie i zawsze.~
+
+@411 = ~Przyznaję, robię to, co uważam za słuszne. W przeciwieństwie do twoich oskarżeń, moje czyny ocaliły mieszkańców tego wybrzeża przed bandytami, górników przed śmiercią z rąk koboldów, a niewolników skazanych na pracę aż do śmierci – przed ich losem...~
+
+@412 = ~Czy nasze pierwsze spotkanie niczego cię nie nauczyło? Ile istot zaatakowałeś od razu, bez chwili namysłu, nie wiedząc nawet, jakie były ich zamiary?! Tylko za to, KIM były?! Ile xvartów – samic i młodych – ZMASAKROWAŁEŚ podczas najazdów na ich wioski?! Ile córek Umberlee zostało wytępionych na Wybrzeżu tylko za swój ŚPIEW?! Albo pojmanych przez „biednych” i „niewinnych” rybaków i gwałconych dla chorej przyjemności?! Wspominasz o koboldach... gdyby górnicy nie wdarli się do ICH domów, nie musieliby się bronić! Robili to, by przetrwać?!~~Czy nasze pierwsze spotkanie niczego cię nie nauczyło? Ile istot zaatakowałaś od razu, bez chwili namysłu, nie wiedząc nawet, jakie były ich zamiary?! Tylko za to, KIM były?! Ile xvartów – samic i młodych – ZMASAKROWAŁAŚ podczas najazdów na ich wioski?! Ile córek Umberlee zostało wytępionych na Wybrzeżu tylko za swój ŚPIEW?! Albo pojmanych przez „biednych” i „niewinnych” rybaków i gwałconych dla chorej przyjemności?! Wspominasz o koboldach... gdyby górnicy nie wdarli się do ICH domów, nie musieliby się bronić! Robili to, by przetrwać?!~
+
+@413 = ~Jesteś młoda i niewiele rozumiesz. Gdybym był tak żądny krwi i bezmyślny, jak twierdzisz, zginęłabyś już podczas naszego pierwszego spotkania... zabiłbym cię bez wahania. A co do atakowania istot bez znajomości ich zamiarów – nigdy nie zaatakowałem nikogo, kto nie zaatakował pierwszy... dotyczy to również xvartów.~~Jesteś młoda i niewiele rozumiesz. Gdybym była tak żądna krwi i bezmyślna, jak twierdzisz, zginęłabyś już podczas naszego pierwszego spotkania... zabiłabym cię bez wahania. A co do atakowania istot bez znajomości ich zamiarów – nigdy nie zaatakowałam nikogo, kto nie zaatakował pierwszy... dotyczy to również xvartów.~
+
+@414 = ~Koboldy sprowadził złoczyńca... ich siedziby znajdowały się daleko stąd. A nawet gdyby było inaczej, może zamiast mordować górników, powinny były spróbować z nimi rozmawiać. Tak postępują istoty rozumne!~
+
+@415 = ~Wszystkie twoje argumenty brzmią bardzo zgrabnie... Z pewnością też sam próbowałeś negocjować z koboldami, zanim ich wybiłeś? I przeprowadziłeś dochodzenie, by mieć pewność, że wymierzasz sprawiedliwość? A może... jednak nie? I nie masz żadnych wyrzutów sumienia?~~Wszystkie twoje argumenty brzmią bardzo zgrabnie... Z pewnością też sama próbowałaś negocjować z koboldami, zanim ich wybiłaś? I przeprowadziłaś dochodzenie, by mieć pewność, że wymierzasz sprawiedliwość? A może... jednak nie? Czy nie I nie masz żadnych wyrzutów sumienia?~
+
+@416 = ~Owszem, mam... Ale nie dlatego, że ich zabiłem... lecz dlatego, że musiałem to zrobić...~~Owszem, mam... Ale nie dlatego, że ich zabiłam... lecz dlatego, że musiałam to zrobić...~
+
+@417 = ~Czy to nie czyni cię podobnym do istot, które zabijasz? A może nawet kimś gorszym? Być może, pod osłoną swojej rzekomej moralności, uderzasz na oślep, usprawiedliwiając się przed sobą i innymi przekonaniem, że stoisz po tej „dobrej stronie” – stronie istniejącej jedynie w twojej wyobraźni.~
+
+@418 = ~<CHARNAME>... Czy ten argument naprawdę niczego w tobie nie porusza?~
+
+@419 = ~To strata czasu... Garricku, zaś co do ciebie...~
+
+@420 = ~Albo to, co uznajemy za dobre, słuszne i prawdziwe, jest takie dla wszystkich – wszędzie i zawsze... albo nie jest. Nie istnieje coś takiego jak moralność subiektywna. Jeśli przyjąć twoje rozumowanie, należałoby pozwolić tym istotom bezlitośnie zabijać ludzi – dla przyjemności... dla pożywienia... dla złota! Sprawa jest prosta: który pogrom wybierzesz? Bo żaden z tych światów nie może istnieć obok drugiego. Nie słyszałem, byś protestowała, gdy rozprawiłem się z rybakami...~~Albo to, co uznajemy za dobre, słuszne i prawdziwe, jest takie dla wszystkich – wszędzie i zawsze... albo nie jest. Nie istnieje coś takiego jak moralność subiektywna. Jeśli przyjąć twoje rozumowanie, należałoby pozwolić tym istotom bezlitośnie zabijać ludzi – dla przyjemności... dla pożywienia... dla złota! Sprawa jest prosta: który pogrom wybierzesz? Bo żaden z tych światów nie może istnieć obok drugiego. Nie słyszałam, byś protestowała, gdy rozprawiłam się z rybakami...~
+
+@421 = ~*Tenya patrzy na ciebie szeroko otwartymi, niebieskimi oczami. Nic nie mówi, lecz widzisz w nich wyraźną dezaprobatę*.~
+
+@422 = ~Minionej nocy Królowa Mórz ukazała mi się, by oznajmić, że jedno z jej dzieci zostało pojmane przez rodzinę rybaków, tuż za Wrotami. Zgodnie z naszymi... informacjami, ich łódź wróciła dziś o świcie do portu. Musicie odnaleźć ją, zanim będzie za późno. Te potwory są zdolne do wszystkiego, a córka Umberlee nie przetrwa długo poza morzem.~
+
+// Edwin
+@423 = ~(Jakby ta dwójka idiotów była do czegokolwiek zdolnych. Wygląda na to, że będę musiał zrobić wszystko sam... znowu...)~
+
+@424 = ~Kim właściwie jest „córka Umberlee”?~
+
+@425 = ~Umberlee ma wiele dzieci, Garricku. W tym przypadku chodzi o syrenę. Nie mamy jednak czasu na rozmowy! Gdy ją odnajdziecie, powiedzcie, że działacie z woli Umberlee – zrozumie, co to znaczy, i przyjmie waszą pomoc.~
+
+@426 = ~Dobrze, ruszajmy.~
+
+@427 = ~Łowienie syreny
+
+Tenya, kapłanka Umberlee, poprosiła nas o odnalezienie syreny pojmanej i wyciągniętej na ląd przez rybaków. Poleciła nam rozpocząć poszukiwania w dokach. Syrena nie przetrwa długo poza wodą, musimy więc się spieszyć.~
+
+@428 = ~Łowienie syreny
+
+Niestety, Larriaz, pojmana syrena, zmarła i nie dało się temu zapobiec. Mam nadzieję, że Tenya... albo Umberlee... nie obwini nas za to.~
+
+@429 = ~Nie ma mowy, żebym ci w tym pomagał, Tenyo. Umberlee może znaleźć sobie innego pionka! Ja mam większe „ryby” do usmażenia!~~Nie ma mowy, żebym ci w tym pomagała, Tenyo. Umberlee może znaleźć sobie innego pionka! Ja mam większe „ryby” do usmażenia!~
+
+@430 = ~Wybraliście drogę, która obraża Umberlee. Teraz poniesiecie konsekwencje, GŁUPCY!
+
+O Umberlee, Królowo Mórz! Daj mi moc, bym ja, twoje dziecko, mogła się bronić i stawić czoło twoim wrogom! Niech twój Gniew spadnie na nich, a samo Morze powstanie, by ich zgładzić!~
+
+@431 = ~Mam nadzieję, że przynosicie dobre wieści... Jeśli nie – nie traćcie mojego czasu!~
+
+@432 = ~Mam nadzieję, że przynosicie dobre wieści...~
+
+@433 = ~Niestety, ale nie przynosimy dobrych wieści. Syrena nie żyje. Nie mogliśmy nic zrobić.~
+
+@434 = ~CO?! Powierzyłam wam PROSTE zadanie! Nawet dla kogoś o WASZYCH żałosnych umiejętnościach! A wy i tak wszystko zniweczyliście! Coście ZROBILI?!~
+
+@435 = ~Tenyo, uspokój się. Zrobiliśmy wszystko, co mogliśmy, ale syrena nie chciała nas słuchać. Jeśli to ma jakiekolwiek znaczenie dla Umberlee, dołożyłem wszelkich starań, by jej odejście było spokojne.~~Tenyo, uspokój się. Zrobiliśmy wszystko, co mogliśmy, ale syrena nie chciała nas słuchać. Jeśli to ma jakiekolwiek znaczenie dla Umberlee, dołożyłam wszelkich starań, by jej odejście było spokojne.~
+
+@436 = ~Przybyliśmy za późno. Zbyt długo przebywała poza wodą, nie dało się jej ocalić. Zresztą... nie chciała być uratowana.~
+
+@437 = ~Wy... wy... Powinnam była zrobić to sama! Oszczędzilibyśmy sobie tej katastrofy! Przez was Królowa Mórz straciła jedno ze swych dzieci! Zostaniecie za to ukarani! Lepiej służcie Umberlee wiernie w przyszłości – inaczej konsekwencje będą straszliwe!~
+
+@438 = ~Królowa Mórz już wyznaczyła wam kolejne zadanie. To logiczna konsekwencja naszego pierwszego spotkania. Winni muszą zostać ukarani – tak jak wy sami, za waszą porażkę.~
+
+// Jaheira
+@439 = ~Co?! Jaki to wszystko ma sens? Wysłaliście nas do zadania, o którym wiedzieliście, że jest niemożliwe, a teraz chcecie nas karać za przewidywalną porażkę? I sądzisz, że kara uczyni nas bardziej skłonnymi do współpracy? Nie zbliżaj się do mnie.~
+
+@440 = ~Dość, Tenyo. Nie chcę mieć nic wspólnego ani z Umberlee, ani z jej wyznawcami. Zostań tu i gnij ze swoją boginią! Żegnaj, kapłanko.~
+
+@441 = ~Ja... dobrze...~
+
+@442 = ~<CHARNAME>... Uczysz się pokory. To dobra rzecz. Nie ruszaj się – to nie potrwa długo... i nie będzie ZBYT bolesne.~
+
+@443 = ~(Tenya szepcze modlitwę do swej bogini. Udaje ci się wychwycić jedynie kilka słów, lecz nie pojmujesz ich znaczenia. Modlitwa zdaje się mówić o obowiązku, o słabości zaszczepionej w wodzie i o lodowatej śmierci czającej się w Wielkiej Ciemności – czymkolwiek ona jest. Modlitwa urywa się, gdy...)~
+
+@444 = ~(Przenikliwy ból rozdziera twoje myśli. Przez chwilę masz wrażenie, że krew krążąca w twoim mózgu zamarza. Wszystko wiruje, po czym ból znika tak szybko, jak się pojawił. Nie zdążyłeś nawet krzyknąć.
+Gdy mija pierwsze oszołomienie, ogarnia cię głębokie osłabienie, które jednak równie szybko ustępuje).~~(Przenikliwy ból rozdziera twoje myśli. Przez chwilę masz wrażenie, że krew krążąca w twoim mózgu zamarza. Wszystko wiruje, po czym ból znika tak szybko, jak się pojawił. Nie zdążyłaś nawet krzyknąć.
+Gdy mija pierwsze oszołomienie, ogarnia cię głębokie osłabienie, które jednak równie szybko ustępuje).~
+
+@445 = ~<CHARNAME> na stałe traci 2 punkty życia.~
+
+@446 = ~To przecież nic dla kogoś takiego jak ty, prawda? ... *wybucha śmiechem*~
+
+@447 = ~A teraz zakładam, że pamiętasz Sonnera i jego ludzi? Tych, którzy skradli magiczną misę podarowaną mojej matce przez boginię? Tych, którzy moją matkę torturowali i zamordowali? Zapewne domyślasz się już, że ci nędzni rybacy sami nie wpadliby na taki pomysł... nigdy nie zdobyliby się na odwagę, by rzucić wyzwanie Umberlee.~
+
+@448 = ~Nasze kapłanki odnalazły osobę odpowiedzialną za te okrucieństwa. To potężny kapłan imieniem Enriack, wysłannik Kościoła Talosa. Ten człowiek musi zapłacić za swoje zbrodnie. Królowa Mórz pragnie, by... ZNIKNĄŁ. I tu właśnie wkraczasz ty.~
+
+
+// Imoen
+@449 = ~Eee... to co, jesteśmy teraz zabójcami? I to jeszcze bez zapłaty... Rozumiem, że matka tej dziewczyny została zabita, ale...~
+
+// Khalid
+@450 = ~*kaszle*... j-j-ja m-m-myślę, że to n-n-nie j-j-jeest d-d-dobry p-p-pomysł...~
+
+// Imoen
+@451 = ~Dopóki wiemy, dlaczego to robimy... Jeśli chodzi o sprawiedliwość, to chyba w porządku. Ale i tak mi się to nie podoba.~
+
+@452 = ~Wygląda na to, że będziemy musieli rozprawić się z tym kapłanem... Umberlee musi mieć poważne braki kadrowe, skoro zleca swoją brudną robotę pierwszej lepszej grupie poszukiwaczy przygód!~
+
+@453 = ~Uważaj, co mówisz... twoja ignorancja czyni z ciebie zwykłego prostaka! Talos jest bezpośrednim zwierzchnikiem... Umberlee. Jeśli zbliżymy się do Enriacka, Władca Burz natychmiast się o tym dowie. Umberlee nie chce drażnić swego przełożonego... przynajmniej nie wprost.~
+
+@454 = ~A więc na tym polega całe to zamieszanie. Umberlee potrzebuje po prostu anonimowych zbirów do wykonywania brudnej roboty. Jakież to... prymitywne.~
+
+@455 = ~Prymitywne? Spodziewałeś się czegoś bardziej... heroicznego? Wybacz, że cię rozczarowałam! *Tenya śmieje się*~
+
+@456 = ~Nie bądź taki ponury, Garricku – nagrody będą naprawdę wspaniałe! Obiecuję, że gdy spełnisz wszystkie życzenia Umberlee, wynagrodzi cię czymś, czego bardzo pragniesz! I będzie to dar przeznaczony wyłącznie dla ciebie.~
+@457 = ~Przejdźmy do szczegółów. Enriack przebywa obecnie w gospodzie Pod Trzema Baryłkami i zamierza stamtąd wyruszyć do Waterdeep. NIE wolno mu postawić stopy na pokładzie statku – jasne? Po tym, co nam uczynił, nie ma mowy, by pozwolono mu wkroczyć do królestwa naszej Matki! Idźcie i zabijcie go!~
+
+@458 = ~Jeszcze jedno: póki co nikt nie wie, że działacie z ramienia Umberlee – a byłoby bardzo niefortunne, gdyby to się zmieniło. A teraz idźcie i postarajcie się wrócić żywi. A co ważniejsze... jako zwycięzcy.~
+
+
+@459 = ~Czy Enriack nie żyje? Nie?! W takim razie dlaczego WCIĄŻ tu jesteście?! Natychmiast odejdźcie!!~
+
+@460 = ~Czy Enriack nie żyje?~
+
+@461 = ~Tak. To była ciężka walka, ale wykonaliśmy to, co należało zrobić...~
+
+@462 = ~Wreszcie! Nie jesteście tak nieudolni, na jakich wyglądacie. Chwała Królowej Mórz! Zniewaga została zmyta krwią! Umberlee jest Matką, a jej zemsta została dokonana!~
+
+@463 = ~Eee... tak... Czy możemy już odejść?~
+
+@464 = ~Tak... dobrze służyliście Umberlee. Idźcie z jej błogosławieństwem.~
+
+@465 = ~Owszem. A co z naszą nagrodą...?~
+
+@466 = ~Nagrodą? Przywilej służby największej bogini Faerunu to dla was za mało?~
+
+@467 = ~Nie.~
+
+@468 = ~Trudno. *wzdycha*... Cóż... biorąc pod uwagę przysługę oddaną Umberlee, pozwalam wam zachować przedmioty zabrane Enriackowi. Niczego więcej nie otrzymacie. Odejdźcie.~
+
+@469 = ~Ja... tak?~
+
+@470 = ~Garricku, mam dla ciebie propozycję. Przyjdź do mnie, kiedy tylko zechcesz... jak już opuścisz tę drużynę, rzecz jasna. Razem dokonamy wielkich rzeczy! Z błogosławieństwem Umberlee odkryjemy cuda morskiego świata. Czekają nas rzeczy niezwykłe – potężniejsze, niż kiedykolwiek odważylibyśmy się marzyć.~
+
+@471 = ~To są życzenia Umberlee? Jej „wielkie plany” wobec mnie? Proponujesz mi... pracę?!~
+
+@472 = ~To raczej pewien rodzaj... partnerstwa, ale możesz to nazywać, jak tylko zechcesz.~
+
+@473 = ~Szczerze mówiąc, nie sądzę, bym chciał wstąpić do kościoła Umberlee. Współpracowałem już z ludźmi wątpliwej reputacji i nie chcę tego powtarzać.~
+
+@474 = ~Nie oczekuję, że dołączysz do naszych szeregów, Garricku. Proponuję jedynie, byś od czasu do czasu ze mną współpracował... bez narażania swojej „moralności”. Plany Umberlee wymagają wielu działań, w wielu miejscach, a utalentowany bard będzie nieoceniony. Wyobraź sobie, jakie cuda ujrzymy! Twoje ballady, pieśni i poematy opowiedzą o nich wszystkich. Twoje talenty znajdą właściwe zastosowanie. Będziesz kimś ważnym – tego jestem pewna.~
+
+@475 = ~Nie wiem, Tenyo. Jesteś... intrygująca i niepokojąca zarazem. Część mnie chętnie by za tobą podążyła, ale muszę przyznać, że nie wiem, czy mogę ci zaufać... Zbyt łatwo sięgnęłaś po gniew swojej bogini przeciw mojemu towarzyszowi.~~Nie wiem, Tenyo. Jesteś... intrygująca i niepokojąca zarazem. Część mnie chętnie by za tobą podążyła, ale muszę przyznać, że nie wiem, czy mogę ci zaufać... Zbyt łatwo sięgnęłaś po gniew swojej bogini przeciw mojej towarzyszce.~
+
+@476 = ~Przykro mi z tego powodu, Garricku, ale nie zawsze taka jestem. Chcę, byś ze mną był...~
+
+@477 = ~Skoro tak mówisz. Na razie muszę jeszcze pomóc mojej drużynie doprowadzić kilka spraw do końca.~
+
+@478 = ~Cóż, w takim razie będziesz miał sporo czasu, by pomyśleć... o nas. Z niecierpliwością będę czekać na twoją odpowiedź, Garricku. Żegnaj.~
+
+@479 = ~Garricku! Miło cię widzieć. Zastanowiłeś się nad moją propozycją?~
+
+@480 = ~Jeszcze nie skończyłem spraw z moim towarzyszem, Tenyo.~~Jeszcze nie skończyłem spraw z moją towarzyszką, Tenyo.~
+
+@481 = ~... To... wielka szkoda. W takim razie będę modlić się do Umberlee o twój sukces.~
+
+@482 = ~Kapłan Talosa
+
+Według Tenyi osobą odpowiedzialną za śmierć jej matki jest kapłan Talosa imieniem Enriack. Ona i jej bogini nakazały nam go zabić – w ramach karę za jego zbrodnie. Obecnie przebywa w gospodzie Pod Trzema Baryłkami.~
+
+@483 = ~Kapłan Talosa
+
+Złożyliśmy Tenyi raport z wykonania zadania związanego z Enriackiem. Była bardzo zadowolona, lecz najwyraźniej uznała to za niewystarczające, by przyznać nam godziwą nagrodę... Wygląda na to, że pomaganie złym bogom nie popłaca.~
+
+@484 = ~Mam szczerą nadzieję, że mnie nie zawiedziesz...~
+
+@485 = ~Garricku, zostań proszę na chwilę.~
+
+@486 = ~Wróciłeś.~
+
+@487 = ~<CHARNAME>... Chcesz jeszcze czegoś?~
+
+@488 = ~Nie. Na razie nie.~
+
+@489 = ~Nie chcę niczego – poza ciałem, które trzymacie w tych waszych ŚWIĘTYCH murach. Nie sądzę, by obecność trupa pozytywnie wpływała na dla wystrój...~
+
+@490 = ~Sądzisz, że prosisz o drobnostkę? Dobrze... możesz zabrać dziecko i odejść. Dałyśmy już odpowiednią nauczkę. Z ciałem zrób, co uznasz za stosowne.~
+
+@491 = ~Syn Tremaina
+
+Odzyskaliśmy ciało dziecka ze świątyni Umberlee. Szczęśliwie się złożyło, że była tam Tenya, chociaż ciągle nie podoba mi się to, jak się mną kiedyś posłużyła.~
+
+@500 = ~Enriack~
+
+@501 = ~Mam nadzieję, że masz BARDZO dobry powód, by wchodzić do mojego pokoju bez zaproszenia.~
+
+@502 = ~Szukam Enriacka. To ty?~
+
+@503 = ~Tak, jestem Enriack. Kim jesteś i czego ode mnie chcesz?~
+
+@504 = ~Obawiam się, że rozgniewałeś niewłaściwą osobę. Masz jakieś ostatnie słowa, zanim odeślę cię w ramiona twojego ukochanego boga, Talosa?~
+
+@505 = ~Ja... co?! Ostrzegam cię – nie będę łatwą zdobyczą! TALOSIE, SPOJRZYJ NA SWEGO WIERNEGO SŁUGĘ! OTO NIOSĘ ZAGŁADĘ W TWOIM IMIENIU!~
+
+@-500 = ~Powietrzny sługa~
+@-501 = ~Burzowa tarcza~
+@-502 = ~Błyskawica~
+
+// Desert stone
+@-520 = ~Klejnot~
+
+@520 = ~Kamień pustyni~
+
+@521 = ~Ten niewielki klejnot wykonano z materiału, którego nigdy wcześniej nie widziałeś. Trudno odgadnąć jego pochodzenie, lecz najpewniej przedstawia pewną wartość.
+
+Kamień jest ciepły w dotyku, nawet gdy otoczenie jest zimne. Być może jest magiczny – a być może to jedynie wrażenie wywołane przez jego niezwykłą strukturę.~~Ten niewielki klejnot wykonano z materiału, którego nigdy wcześniej nie widziałaś. Trudno odgadnąć jego pochodzenie, lecz najpewniej przedstawia pewną wartość.
+
+Kamień jest ciepły w dotyku, nawet gdy otoczenie jest zimne. Być może jest magiczny – a być może to jedynie wrażenie wywołane przez jego niezwykłą strukturę.~
+
+@522 = ~Czary Poznania niewiele mogą powiedzieć o tym kamieniu.
+
+Według legend należał on niegdyś do ifryta ze Sfery Żywiołu Ognia, który ozdabiał nim swoją ulubioną magiczną szablę. Mówi się, że ifryt ten został pojmany przez maga sha’ira i skazany na stuletnią służbę. Aby skrócić swój wyrok, miał wynegocjować oddanie broni w zamian za krótszą niewolę.
+
+Sha’ir przechowywał szablę przez wiele lat, aż w końcu – potrzebując pieniędzy – sprzedał ją.
+
+Nie masz pojęcia, w jaki sposób ten klejnot trafił tutaj ani jakie są jego właściwości... o ile w ogóle jakieś posiada.~
+
+
+@523 = ~Powiedz mi, interesujesz się może klejnotami?~
+
+@524 = ~Nie, raczej nie.~
+
+@525 = ~A to przepraszam, że zawracałam głowę.~
+
+@526 = ~To zależy. Jakiego rodzaju kamienie masz na myśli?~
+
+@527 = ~Ach, wiedziałam! Już tłumaczę. Jeden z moich przyjaciół sprowadził ostatnio szczególnie rzadki klejnot. W istocie – nigdy wcześniej nie widziałam niczego podobnego!~
+
+@528 = ~Sprowadził, powiadasz? A skąd?~
+
+@529 = ~Mój przyjaciel twierdzi, że kamień pochodzi z odległych krain dalekiego południa – z Zakhary. Podobno są tam ogromne pustynie i wielkie bogactwa mineralne! Mówi się też, że żyje tam wielu dżinnów i można je spotkać na każdym kroku! O ile oczywiście nie padniesz ofiarą jakiegoś uroku, hahaha!~
+
+@530 = ~Właściwie to jednak mnie to nie interesuje. Rozejrzę się za innymi usługami.~
+
+@531 = ~Zabawne. A co to wszystko ma wspólnego z klejnotami?~
+
+@532 = ~No tak! Oczywiście! Spójrz tylko – oto on. Dziwny, prawda? Zobacz tę czystość, te wspaniałe barwy... aż bije od niego egzotyka! Doprawdy fascynujący, nie sądzisz?~
+
+@533 = ~Rzeczywiście, bardzo ładny. Ale do czego on właściwie służy?~
+
+@534 = ~Do czego?! No cóż, można nim... hmm! Obdarować krewnego albo przyjaciela przy wyjątkowej okazji! Wywołać uśmiech na twarzy pięknej damy – albo przystojnego mężczyzny! Można nim...~
+
+@535 = ~Dobrze, dobrze, dziękuję – rozumiem. Czyli nie jest zbyt użyteczny. A ile kosztuje?~
+
+@536 = ~Dla kogoś tak wyjątkowego jak ty oddam go za... 800 sztuk złota. To dosłownie grosze za takie cudo.~
+
+@537 = ~Co?! To mnóstwo złota jak na zwykły kamień!~
+
+@538 = ~Twoja cena jest nieco wygórowana.~
+
+@539 = ~<CHARNAME>? Myślę, że kupię ten kamień... jeśli pozwolisz.~
+
+@540 = ~Ty? Cóż... jeśli chcesz, proszę bardzo. Mnie i tak na nic by się nie przydał.~
+
+@541 = ~Ummm... czy byłaby możliwość pożyczenia mi trochę złota? Oddam je tak szybko, jak tylko będę mógł! Moje finanse są nieco... ekhm... uszczuplone.~
+
+@542 = ~Nie, przykro mi. Nie mogę ci pomóc.~
+
+@543 = ~W takim razie trudno. Sprzedam go komuś innemu. Przegapiasz prawdziwą okazję!~
+
+@544 = ~Hmm... skoro chcesz, to proszę. Oto pieniądze.~
+
+@545 = ~Bardzo ci dziękuję, <CHARNAME>! Proszę, moja dobra pani!~
+
+@546 = ~Chyba to już wszystko...~
+
+@547 = ~Garricku, tak z ciekawości... co zamierzasz z nim zrobić?~
+
+@548 = ~*Garrick rumieni się* No cóż... ja... zamierzam podarować go Tenyi.~
+
+@549 = ~Słucham?!~
+
+@550 = ~Ja... tak. Myślę, że sprawi jej radość... kamień...~
+
+@551 = ~Garricku, nie musisz się przede mną tłumaczyć – bylebyś mi oddał pieniądze.~
+
+@552 = ~Dziękuję, <CHARNAME>.~
+
+@553 = ~Mam nadzieję, że zdajesz sobie sprawę, że ona ma dwanaście lat... i jest dość kłopotliwa... no i niezbyt miła, jeśli wiesz, co mam na myśli...~
+
+@554 = ~Wiem, <CHARNAME>. Wiem.~
+
+@555 = ~Naprawdę jesteś niedorzeczny, Garricku. Lepiej szybko mi oddaj to złoto!~
+
+@556 = ~*Garrick spuszcza wzrok i nie mówi już nic więcej*~
+
+@557 = ~Dziękuję.~
+
+/// Podarunek dla Tenyi
+@560 = ~Tak? Czy czegoś potrzebujesz?~
+
+@561 = ~Tenyo, ja... przyniosłem ci coś. T-to znaczy... prezent.~
+
+@562 = ~Przyniosłeś mi PREZENT? Dla mnie?~
+
+@563 = ~Tak. Spójrz...~
+
+@564 = ~*Tenya przez chwilę przygląda się kamieniowi, po czym spogląda na Garricka i uśmiecha się*. Dziękuję, Garricku... to bardzo miłe z twojej strony... naprawdę dziękuję. To piękny klejnot. Skąd go masz?~
+
+@565 = ~Pochodzi z pustynnych krain dalekiego południa.~
+
+@566 = ~*Tenya śmieje się* Jakże to trafne... podarować kamień pustyni kapłance Królowej Mórz. Doceniam ironię. Och, Garricku... Sprawiłeś mi wielką przyjemność. Obiecuję, że będę go nosić. Zawsze.~
+
+@567 = ~Naprawdę? Och, ja... no cóż, ja... chyba musimy już iść. <CHARNAME>... Czas już ruszać, prawda? Mamy jeszcze tyle do zrobienia i... eee...~
+
+@568 = ~Nie wątpię. Wróć niebawem, Garricku.~
+
+/// Garrick – zakończenie BG1
+@570 = ~<CHARNAME>...~
+
+@571 = ~Długo o tym myślałem... i doszedłem do wniosku, że nadszedł czas, byśmy się rozstali. Ja... wracam do Świątyni Królowej Mórz. Powiem Tenyi, że przyjmuję jej propozycję.~
+
+@572 = ~Zrób, co uważasz za stosowne, Garricku. Będzie nam ciebie brakowało. A Tenya jest wielką szczęściarą.~
+
+@573 = ~Wiem, <CHARNAME>. Mnie również będzie brakowało waszego towarzystwa. Ale jeszcze się spotkamy – jestem tego pewien. Dbaj o siebie, dobrze?~
+
+@574 = ~Ty też. Żegnaj, Garricku.~
+
+@575 = ~Co?! Ty zdrajco! Odchodzisz, kiedy najbardziej cię potrzebuję?! Idź, znikaj! Obyśmy nigdy więcej się nie spotkali!~
+
+@576 = ~Ale...~
+
+@577 = ~ODEJDŹ!~
+
+@578 = ~Ja... cóż, <CHARNAME>. Żegnaj.~
+
+@579 = ~Akcja werbunkowa
+
+Bard Garrick jest zbyt zajęty Tenyą, by towarzyszyć mi w wyprawie do Smoczej Włóczni.~
+
+
+// Garrick in BG2 -> "Gorrick"
+@580 = ~Gorrick~
+// from #27838
+@581 = ~Zastanawiam się, kim jest ten gnom, który zawsze stoi za Gorrickiem. Zdaje mi się, że wygląda dość słodko..~
+// from #27839
+@582 = ~Gorrick może i jest zabawnym mężczyzną, ale raczej nie takim, który mógłby odebrać mi serce. Jak na barda, zdaje się on za bardzo wahać i niepewnie wymawia dworne słowa.~
+// from #27840
+@583 = ~Gdybym kiedykolwiek znalazła mężczyznę, który potrafi przemawiać tak jak Gorrick, ale płynnie i z pasją... wtedy ktoś taki najpewniej zawładnąłby moim sercem.~
+// from #27870
+@584 = ~Eee... Gorrick, czyż nie? Co mogę dla ciebie zrobić?~
+// from #27875
+@585 = ~Och... rozumiem. Cóż, dzięki, Gorricku.~
+// from #27905
+@586 = ~To twoje słowa, mały gnomie, skradły mi serce. Umieszczenie ich w ustach Gorricka nic dla mnie nie zmieniło. Niezależnie od tego kocham cię za to.~
+// from #27843
+@587 = ~Tego głupiego chłopaka, Gorricka trudno czegoś nauczyć... Czasem myślę, że on ma całkiem pusto w głowie.~
+// from #27835
+@588 = ~Czy ten Gorrick naprawdę jest taki głupi... czy on naprawdę myśli, że lady Irlana nie przejrzała jego podstępu?~
+// from #27837
+@589 = ~To dość zabawne obserwować, co Gorrick wyczynia, by zdobyć serce tej pani. Nie mogę się doczekać, żeby zobaczyć, co też teraz wymyśli.~
+// from #27901
+@590 = ~Cóż, może ten gnom, który stoi za naszym poczciwym Gorrickiem, będzie umiał udzielić nam odpowiedzi. Co powiesz, panie gnomie?~
+// from #27906
+@591 = ~A gdzie jest teraz ten Gorrick?~
+// from #27863 - Silke -> Ragaei
+@592 = ~Chcesz powiedzieć, bardzie, że nas nie pamiętasz? Pracowałeś ze złą czarodziejką, Ragaei, kiedy się spotkaliśmy.~
+// from #27834 Baldur's Gate -> Waterdeep
+@593 = ~Wyglądasz mi dziwnie znajomo. Spotkaliśmy się może w Waterdeep? Nie mogę sobie przypomnieć.~
+// from #27864 - Silke -> Ragaei
+@594 = ~Hmm. Nie, nie przypominam sobie. Co to za Ragaei?~
+
+
+
+//
+// Installation - additional strings
+//
+@600 = ~Błąd podczas instalacji zgodności z Worldmap. Czy zainstalowano BGT?~
+

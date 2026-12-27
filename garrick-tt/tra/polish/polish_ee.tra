@@ -1,0 +1,69 @@
+// The EE engine automatically generates the usable/unusable block of item descriptions, so we need some slightly modified descriptions for them
+@9 = ~Ten niewielki flet wykonano dawno temu w odległym Evermeet. Wiele lat temu został zakupiony i sprowadzony do Faerûnu przez Firebeada Elvenhaira  i od tamtej pory towarzyszył mu w licznych podróżach po całym kontynencie.
+
+Choć na pierwszy rzut oka wydaje się zwyczajnym instrumentem, flet posiada magiczne właściwości, które sprawiają, że grający na nim bard jest lepiej odbierany przez swoją publiczność.
+
+PARAMETRY:
+
+Właściwości ładunków:
+– Przyjaciele, raz dziennie~
+@11 = ~Ten niewielki flet wykonano dawno temu w odległym Evermeet. Wiele lat temu został zakupiony i sprowadzony do Faerûnu przez Firebeada Elvenhaira i od tamtej pory towarzyszył mu w licznych podróżach po całym kontynencie.
+
+Pewna driada z Chmurnych Szczytów, wdzięczna Garrickowi za pomoc w ocaleniu jej drzewa, podarowała mu jeden ze swych włosów. Po tym, jak flet pękł wskutek niefortunnego wypadku, Garrick przewiązał instrument magicznym włosem. Od tej pory flet obdarza swego właściciela niezwykłymi zdolnościami.
+
+PARAMETRY:
+
+Właściwości ładunków:
+– Korowa skóra, dwa razy dziennie~
+@13 = ~Skrzypce to smyczkowy instrument strunowy posiadający cztery struny, płytkie pudło rezonansowe oraz podstrunnicę pozbawioną progów. Najczęściej gra się na nich przy pomocy smyczka, choć możliwa jest również palcami.
+
+Elfy darzą skrzypce szczególnym upodobaniem, a ich rzemieślnicy tworzą jedne z najdoskonalszych instrumentów tego typu w całym Faerûnie.~
+@15 = ~Instrument ten znany jest także jako „Skrzypce Tallowa”, ale muzycy rzadko posługują się tym określeniem, ponieważ wymawianie imienia Mikołaja Tallowa uważane jest za przynoszące pecha. Mikołaj urodził się w Vast, niedaleko Wysokiego Haspur, jako syn kupca z branży artykułów gospodarstwa domowego. Z uwagi na bezustanny ruch, jaki panował w okolicy, Mikołaj poznał wiele kultur. Jednym z podróżników, których dane mu było poznać, był elficki muzyk Relev Thinriver. Relev pokazał Mikołajowi skrzypce i uczył go przez kilka lat, kiedy tak włóczył się po okolicy. Relev zauważył, że Mikołaj jest bardzo uzdolnionym dzieckiem, z szybkimi palcami, chętnym do nauki umysłem oraz pasją poznawczą. Relev spostrzegł też, że Mikołaj był niezwykle dumny i arogancki. Pomimo tych niedoskonałości Mikołaja, Relev nauczył go wszystkiego, co sam umiał.
+
+Po tym, jak banda orków zamordowała Releva, Mikołaj zaczął ćwiczyć na własną rękę wędrując po Vast. Mimo swych podróży zawsze wracał do samotnych szczytów w miejscu swych urodzin. Z uwagi na swój nieprawdopodobny talent i pełne pasji spektakle, stał się sławny w całym Vast, na południowym Morzu Księżycowym i w Sembii. Wreszcie wieści o młodym dumnym wirtuozie dotarły do uszu mieszkającego niedaleko bandziora z Calaunt, Straszliwego Ghona. Kiedy Straszliwy wraz ze swoją bandą podróżowali Przełęczą Elfiej Krwi, zatrzymali się w gospodzie Pod Opancerzonym Elfem i zażądali, aby Mikołaj, który akurat tam siedział i wraz z ojcem spożywał obiad, zagrał coś dla nich.
+
+Mikołaj odmówił. Nazwał Straszliwego i członków jego bandy cuchnącymi bękartami, a następnie spróbował wyjść z godnością. Straszliwy jednakże zaatakował jego dumę, twierdząc, że Mikołaj boi się grać, ponieważ przez swój brak talentu zostanie wyrzucony z gospody. Mikołaj odparował, że jego umiejętności są tak wielkie, że potrafiłby wskrzesić zmarłych z grobów. Zadowolony z takiego wyzwania Straszliwy Ghon błyskawicznie chwycił ojca Mikołaja i zamordował go ciosem w samo serce. Kiedy kilku innych mieszkańców wioski usiłowało temu przeszkodzić, zostali zamordowani przez bandytów Straszliwego Ghona.
+
+Straszliwy Ghon prowokująco stanął nad zwłokami ojca Mikołaja i tak rzekł: „No co, zapomniałeś języka w gębie, grajku?” Bez słowa Mikołaj wyjął smyczek i skrzypce spod pachy i zaczął grać melodię, jakiej jeszcze mieszkańcy Wysokiego Haspur nie słyszeli, i jakiej nikt w Faerûnie nigdy już nie usłyszy. Mikołaj grał z nieodpartą pasją i zacięciem. Świadkowie powiadali później, że był podobny do szaleńca bijącego po strunach z szybkością, której nikt nie był w stanie sobie wyobrazić. Gdy Mikołaj doszedł już do punktu kulminacyjnego swego szaleńczego utworu, wówczas Straszliwy Ghon i jego banda z przerażeniem patrzyli, jak dusze mężczyzn i kobiet, których właśnie pozabijali, powstają z martwych ciał i rzucają się z przeraźliwymi okrzykami na swych morderców. Bandyci zginęli straszliwą śmiercią, zmrożeni cieniami swych ofiar. Sam Mikołaj grał dalej, tańcząc po ulicach i pastwiskach swej rodzinnej krainy, dopóki każdy mężczyzna, każda kobieta, każde dziecko i każde zwierzę kiedykolwiek tam pochowane nie powstały z martwych i dreptały w miejscu. Wreszcie Mikołaj ze swą muzyką zniknął w daleko położonej dolinie, wchodząc w pas mgły, która tajemniczo zniknęła tak szybko, jak się pojawiła.
+
+Legendy mówią o tym, że w zamglone noce duch Mikołaja Tallowa powraca do swej rodzinnej krainy, grając na upiornych skrzypcach, a tłum zmartwychwstańców pląsa za nim w poświacie księżyca.
+
+PARAMETRY:
+
+Właściwości ładunków:
+– Potwory z cienia, raz dziennie
+Przywołuje 1k4 cienie
+Czas działania: 9 rund
+
+Waga: 3~
+@19 = ~Ten kolczyk został podarowany Garrickowi przez Tenyę, kapłankę Umberlee, w dowód wdzięczności za okazaną pomoc.
+
+Zamieszkuje go niewielki duch ze Sfery Żywiołu Wody, co tłumaczy jego magiczne właściwości. Duch zdaje się być szczególnie przywiązany do Garricka.
+
+PARAMETRY:
+
+Specjalne:
+– Mądrość: -1
+– Inteligencja: +1
+– Wiedza: +10
+– Przedmiot przeklęty
+
+Właściwości ładunków:
+– Sanktuarium, trzy razy dziennie~
+
+@310 = ~Na bogów, nigdy bym nie uwierzył, że to możliwe! Pokonaliśmy potężnego demona i powstrzymaliśmy go przed szerzeniem śmierci i zniszczenia w Faerûnie! To dzień świętowania! Będę opiewał nasz czyn we wszystkich karczmach i tawernach Wybrzeża!~
+
+@326 = ~To... to tradycyjna pieśń bitewna. Zna ją niemal każdy bard, który choć trochę liczy się w tej części Faerûnu. Dodaje odwagi tym, którzy jej słuchają.~
+
+@466 = ~Nagrodą? Przywilej służby największej bogini Faerûnu to dla was za mało?~
+
+// #27444 in BGEE
+@371 = ~Rybacy i kapłanka
+
+„Kapłanka”, którą miałem uśmiercić to co najwyżej kilkunasto-, może dwunastoletnie, dziecko. Twierdzi, że rybacy zamordowali jej matkę. Zamierzam to z nimi przedyskutować.~
+// #1827 in BGEE
+@491 = ~Syn Tremaina
+
+Odzyskaliśmy ciało dziecka ze świątyni Umberlee. Szczęśliwie się złożyło, że była tam Tenya, chociaż ciągle nie podoba mi się to, jak się mną kiedyś posłużyła.~
+@569 = ~Duch, który zamieszkuje kolczyk, jest szczególnie przywiązany do Garricka.~
+@570 = ~Garrick~
